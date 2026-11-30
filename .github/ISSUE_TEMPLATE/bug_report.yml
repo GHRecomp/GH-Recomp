@@ -1,0 +1,47 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please don't ask for game files or post links to them: those issues are closed.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Guitar Hero III
+        - Guitar Hero Metallica
+        - Guitar Hero Warriors of Rock
+        - The launcher
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Release
+      description: The name of the zip you downloaded, e.g. GH Recomp 2026-11-29
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: The steps that make it happen, if you know them.
+    validations:
+      required: true
+  - type: dropdown
+    id: experimental
+    attributes:
+      label: Experimental features
+      options:
+        - "On"
+        - "Off"
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Attach gh3.log from the game's folder (the launcher's "Open the log" opens it). If the game crashed,
+        attach gh3.dmp too. Check them first for anything you'd rather not share, like your Windows user name in paths.
